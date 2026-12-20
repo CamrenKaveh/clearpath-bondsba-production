@@ -29,10 +29,36 @@
     <meta name="twitter:description" content="Free SBA 7(a) eligibility screening, guaranty fee calculator, and document checklist — no login required." />
     <meta name="twitter:image" content="https://bondsba.com/bondsba-terminal-logo.png" />
     <meta name="twitter:image:alt" content="BondSBA Terminal logo" />
+    <!-- AdSense site verification + Auto Ads. Auto Ads are toggled per-site in the
+         AdSense dashboard; this script + meta tag are all the page needs. -->
+    <meta name="google-adsense-account" content="ca-pub-1746307224219740" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1746307224219740" crossorigin="anonymous"></script>
     <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <!-- Google Analytics 4: loads only on bondsba.com (not clearpath domains, previews, or localhost). -->
     <script>
       (function () {
+        var host = window.location.hostname;
+        if (host !== 'bondsba.com' && host !== 'www.bondsba.com') return;
+        var id = 'G-BGZ12SZXBW';
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', id);
+      })();
+    </script>
+    <script>
+      (function () {
+        var isClearpath = ['clearpathsbaloan', 'clearpathsba'].some(function (host) {
+          return window.location.hostname.indexOf(host) !== -1;
+        });
+        var faviconPath = isClearpath ? '/clearpath-icon.svg' : '/bondsba-icon.svg';
+        var iconEl = document.head.querySelector('link[rel="icon"]');
+        if (iconEl) iconEl.setAttribute('href', faviconPath);
+
         var routeMeta = {
           '/': {
             title: 'BondSBA Terminal | SBA Loan Analysis and Contractor Bond Readiness',
@@ -129,8 +155,12 @@
         var config = routeMeta[window.location.pathname];
         if (!config) return;
 
-        var canonicalUrl = 'https://bondsba.com' + window.location.pathname;
-        document.title = config.title;
+        // Canonical must match the serving domain so each site ranks for its own
+        // keyword cluster (ClearPath = SBA, BondSBA = surety) instead of one
+        // domain canonicalising away the other.
+        var canonicalOrigin = isClearpath ? 'https://clearpathsbaloan.com' : 'https://bondsba.com';
+        var canonicalUrl = canonicalOrigin + window.location.pathname;
+        document.title = isClearpath ? ('ClearPath | ' + config.title) : ('BondSBA | ' + config.title);
 
         function setAttr(selector, attr, value) {
           var el = document.head.querySelector(selector);
@@ -274,7 +304,7 @@
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
     <!-- Icons & Theme -->
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/bondsba-icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="theme-color" content="#0A2540" />

@@ -176,6 +176,22 @@
  var schema=document.createElement('script');schema.type='application/ld+json';schema.textContent=JSON.stringify({'@context':'https://schema.org','@type':'SoftwareApplication',name:'BondSBA',applicationCategory:'FinanceApplication',operatingSystem:'Web',url:'https://bondsba.com',description:description,offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}});document.head.appendChild(schema);
 })();
 </script>
+    <!-- Google Analytics 4: loads only on bondsba.com (not clearpath domains, previews, or localhost). -->
+    <script>
+      (function () {
+        var host = window.location.hostname;
+        if (host !== 'bondsba.com' && host !== 'www.bondsba.com') return;
+        var id = 'G-BGZ12SZXBW';
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        window.gtag('config', id);
+      })();
+    </script>
 </head>
   <body>
     <div id="root"></div>

@@ -33,6 +33,7 @@ const commonLinks = [
   { href: '/sba-7a-construction-guide', label: 'SBA 7(a) for Construction' },
   { href: '/overbilled-vs-underbilled-guide', label: 'Overbilled vs Underbilled Guide' },
   { href: '/contractor-bond-submission-scorecard', label: 'Bond Submission Scorecard' },
+  { href: '/about', label: 'About BondSBA' },
 ];
 
 const pages = [...cashGuides,
@@ -602,6 +603,30 @@ function renderPage(page) {
 </html>`;
 }
 
+pages.push({
+  slug: 'about',
+  reviewed: 'December 20, 2026',
+  title: 'About BondSBA: Free Contractor Cash Flow and Bond Prep Tools | BondSBA',
+  description: 'BondSBA builds free planning tools for contractors preparing for surety bonding and SBA financing. What the site does, what it does not do, and how to contact us.',
+  heading: 'About BondSBA',
+  eyebrow: 'Who we are',
+  intro: 'BondSBA offers free tools and plain-English guides that help contractors organize their numbers before they talk to a surety, a bank or an SBA lender.',
+  primaryCta: { href: '/#workspace', label: 'Open the free cash forecast' },
+  secondaryCta: { href: '/surety-submission-checklist', label: 'Read the surety checklist' },
+  sections: [
+    ['What BondSBA does', 'The site provides a 13-week contractor cash flow forecast with payment-delay stress tests, WIP schedule checks, and a printable bond-prep review packet. Guides explain how sureties and SBA lenders read the same numbers.'],
+    ['What BondSBA is not', 'BondSBA is not a surety company, bank, SBA lender or financial adviser, and it does not issue bonds or make credit decisions. Outputs are planning aids. Final bonding and lending decisions belong to the surety or lender reviewing the full file.'],
+    ['Your data', 'The free forecast tools run in your browser and your figures stay on your device. See the privacy policy for details on analytics and advertising cookies.'],
+    ['How guides are kept current', 'Each guide shows a last-reviewed date. SBA and bonding rules change, so check current SBA.gov guidance and your surety or lender before relying on any figure.'],
+    ['Contact', 'Questions, corrections or requests to improve a guide: contactbondsba@gmail.com.'],
+  ],
+  faq: [
+    ['Is BondSBA free?', 'Yes. The cash flow forecast, templates and guides are free and need no signup.'],
+    ['Can BondSBA tell me how much bonding I qualify for?', 'No. The capacity guide gives directional rules of thumb. Only a surety can set a bond limit after reviewing your full financials and WIP.'],
+    ['Does BondSBA store my financial figures?', 'The free forecast tools keep figures in your browser. They are not uploaded to a server.'],
+  ],
+});
+
 for (const page of pages) {
   const targetDir = path.join(publicDir, page.slug);
   fs.mkdirSync(targetDir, { recursive: true });
@@ -610,5 +635,12 @@ for (const page of pages) {
 
 console.log(`Generated ${pages.length} static SEO landing pages.`);
 
-const urls = ["/", ...pages.map(page => `/${page.slug}`), "/privacy", "/terms"];
-fs.writeFileSync(path.join(publicDir, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteOrigin}${url}</loc></url>`).join("\n")}</urlset>\n`);
+const monthIndex = { January: 1, February: 2, March: 3, April: 4, May: 5, June: 6, July: 7, August: 8, September: 9, October: 10, November: 11, December: 12 };
+function isoFromReviewed(text) {
+  const m = /^([A-Za-z]+) (\d{1,2}), (\d{4})$/.exec(text || '');
+  if (!m || !monthIndex[m[1]]) return null;
+  return `${m[3]}-${String(monthIndex[m[1]]).padStart(2, '0')}-${String(m[2]).padStart(2, '0')}`;
+}
+// lastmod only when a page carries a real "reviewed" date; never invent one.
+const urls = [{ loc: '/' }, ...pages.map(page => ({ loc: `/${page.slug}`, lastmod: isoFromReviewed(page.reviewed) }))];
+fs.writeFileSync(path.join(publicDir, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(u => `<url><loc>${siteOrigin}${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ''}</url>`).join("\n")}</urlset>\n`);

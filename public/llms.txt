@@ -1,29 +1,31 @@
-# BondSBA Terminal
-Canonical: https://bondsba.com
-Primary audience: contractor-heavy brokers, construction CPAs/fractional CFOs, surety producers.
+# BondSBA
 
-## Core value
-BondSBA helps teams turn incomplete contractor files into cleaner underwriting-ready packets.
-Compared to spreadsheet/email-only process, BondSBA adds:
-- explicit readiness status
-- owner-assigned next actions
-- missing-item and follow-up visibility
-- sharable handoff output
-- repeat weekly operating cadence
+> Free tools and plain-English guides for contractors preparing for surety bonding and SBA financing: a 13-week cash flow forecast with payment-delay stress tests, WIP (work-in-progress) schedule checks, and a printable bond-prep review packet. No signup. Figures stay in your browser. BondSBA is a planning tool, not a surety, lender or financial adviser.
 
-## Key pages
-- https://bondsba.com/contractor-submission-readiness
-- https://bondsba.com/submission-ops-queue
-- https://bondsba.com/surety-underwriting
-- https://bondsba.com/sba-loan-requirements
-- https://bondsba.com/sba-loan-documents
-- https://bondsba.com/sba-7a-calculator-guide
-- https://bondsba.com/trust-security
-- https://bondsba.com/roi-dashboard
+Canonical site: https://bondsba.com
 
-## Trust posture summary
-- auth on protected workflows
-- RBAC/domain isolation
-- rate limiting on heavy endpoints
-- noindex on protected routes
-- audit logging on sensitive actions
+## Free tools
+- [Contractor cash flow forecast and workspace](https://bondsba.com/#workspace): build a 13-week forecast, stress-test late payments and print a review packet.
+- [Free 13-week cash flow input template](https://bondsba.com/13-week-cash-flow-template): downloadable CSV inputs for the forecast.
+- [Bond capacity calculator guide](https://bondsba.com/bond-capacity-calculator): how working capital and net worth shape bond capacity.
+- [Contractor bond submission scorecard](https://bondsba.com/contractor-bond-submission-scorecard): check a bond file before it goes to a surety.
+
+## Surety and bonding guides
+- [Contractor cash flow forecast: 13-week guide](https://bondsba.com/contractor-cash-flow-forecast)
+- [WIP schedule checks: costs, billings and estimates](https://bondsba.com/wip-schedule-errors)
+- [Overbilling vs underbilling: WIP examples and formula](https://bondsba.com/overbilled-vs-underbilled-guide)
+- [Contractor surety submission checklist](https://bondsba.com/surety-submission-checklist)
+- [Contractor bonding guide](https://bondsba.com/contractor-bonding)
+- [Surety underwriting guide](https://bondsba.com/surety-underwriting)
+- [Contractor submission readiness](https://bondsba.com/contractor-submission-readiness)
+- [Submission ops queue guide](https://bondsba.com/submission-ops-queue-guide)
+
+## SBA financing guides
+- [SBA 7(a) for construction companies](https://bondsba.com/sba-7a-construction-guide)
+- [SBA 7(a) calculator guide](https://bondsba.com/sba-7a-calculator-guide)
+- [SBA 504 loans guide](https://bondsba.com/sba-504-loans)
+- [SBA loan requirements guide](https://bondsba.com/sba-loan-requirements)
+- [SBA loan documents checklist](https://bondsba.com/sba-loan-documents)
+
+## About
+- [About BondSBA](https://bondsba.com/about): what the site is, what it is not, and how to contact us.

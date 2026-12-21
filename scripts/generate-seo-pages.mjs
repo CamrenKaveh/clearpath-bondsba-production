@@ -38,27 +38,96 @@ const commonLinks = [
 
 const pages = [...cashGuides,
   {
-    slug: 'bond-capacity-calculator',
-    title: 'Contractor Bond Capacity Calculator Guide | BondSBA',
-    description: 'Estimate contractor bond capacity using practical working-capital and net-worth frameworks, then move into submission-readiness workflow.',
-    heading: 'Contractor Bond Capacity Calculator Guide',
-    eyebrow: 'Bonding capacity planning',
-    intro: 'Use this guide to frame bond capacity conversations before market outreach. Then move into BondSBA to clean packet quality and reduce follow-up cycles.',
-    primaryCta: { href: '/surety-dashboard', label: 'Open Surety Workflow' },
-    secondaryCta: { href: '/submission-ops-queue', label: 'Open Submission Ops Queue' },
-    sections: [
-      ['What bond capacity usually depends on', 'Underwriters typically focus on working capital support, tangible net worth, profitability stability, backlog concentration, and organizational continuity.'],
-      ['Why calculators are only a starting point', 'Rule-of-thumb capacity math can guide expectations, but final support depends on WIP quality, bank relationship context, and file-level risk signals.'],
-      ['How to use this in practice', 'Estimate capacity range first, then prepare a cleaner packet that answers likely follow-up questions before submission.'],
-      ['Best next step', 'Run the surety workflow and use the readiness output to improve bond capacity conversations with cleaner data and narrative support.'],
+    "slug": "bond-capacity-calculator",
+    "reviewed": "December 20, 2026",
+    "title": "How Much Bonding Can My Contractor Business Get? | BondSBA",
+    "description": "How sureties size a contractor's bond capacity: single and aggregate limits, working capital multiples, what changes the answer, and a hypothetical example.",
+    "heading": "How much bonding can my contractor business get?",
+    "eyebrow": "Bond capacity",
+    "intro": "Your bonding capacity is set by the surety, not by a published formula. It usually shows up as a single limit for your largest job and an aggregate limit for all active bonded work. Advisers often cite a rule of thumb of roughly 10 to 20 times working capital, but the real number depends on your financials, your track record and the surety's own judgment.",
+    "primaryCta": {
+      "href": "/#workspace",
+      "label": "Open the free cash forecast"
+    },
+    "secondaryCta": {
+      "href": "/contractor-bond-submission-scorecard",
+      "label": "Score your bond submission"
+    },
+    "sections": [
+      [
+        "What are single and aggregate bond limits?",
+        "A single limit is the largest individual contract a surety will bond for you. An aggregate limit is the combined value of all your active bonded projects at one time. Both are set by the surety after it reviews your company. Think of the aggregate as a ceiling on how much bonded work you can have underway, and the single limit as the ceiling on any one job. When a job is awarded, the surety looks at the new contract and at the work you already have in progress. A limit is an approved program, not a promise that every bond request will be issued, because sureties keep discretion over whether to issue bonding."
+      ],
+      [
+        "How do sureties think about working capital and net worth?",
+        "Working capital is current assets minus current liabilities. It is the cushion that pays for payroll, materials and subcontractors while you wait to be paid, and advisers treat it as a central input to capacity. Net worth is total assets minus total liabilities. Sureties do not necessarily take your balance sheet at face value. One CPA firm says receivables more than 90 days old may be discounted, that sureties generally discount inventory (it cites 50%) and certain prepaid expenses, and that shareholder notes receivable and owner receivables classified as current are discounted. The adjusted figure can be lower than the one on your statement."
+      ],
+      [
+        "What are the three Cs, and what else do sureties review?",
+        "The three Cs of bonding are commonly listed as capital, capacity and character. Surety and construction attorneys writing in the NASBP Surety Bond Quarterly say that shorthand falls short of the full prequalification process. They describe underwriters generally asking for CPA-audited financial statements for the preceding three years, plus current statements, a detailed work-in-progress report, information on bank and other credit relationships, project history, equipment and personnel reports, resumes of key employees, and often personal financial statements of key individuals and owners, especially for small businesses. Specifics vary from surety to surety."
+      ],
+      [
+        "What working capital multiples do people quote?",
+        "Advisers describe aggregate capacity as a multiple of working capital. One CPA firm (UHY) says sureties calculate capacity using the lesser of 10 to 20 times working capital or 10 to 20 times net worth. Another (JMCO) says sureties typically apply a multiplier of around 10 times net working capital, so $500,000 of working capital points to a program in the $5 million range, and that there is no universal formula. These are rules of thumb, not standards. Sureties do not publish their formulas, and the two advisers give different ranges, so treat any multiple as a rough planning range and confirm it with a surety professional."
+      ],
+      [
+        "How do backlog, profitability, bank line and experience change the answer?",
+        "Backlog and work in progress show how much of your capacity is already used. JMCO describes a work-in-progress schedule as showing costs to date, estimated costs to complete and profit recognition by job, and says a current, reconciled schedule signals financial control while an outdated one limits what a surety will extend. NASBP's authors note that sureties track work in progress to spot profit fade and watch for under-billings, and that they ask about bank and credit relationships. JMCO also lists your track record of completing work as an underwriting factor. How much weight each item gets differs by surety."
+      ],
+      [
+        "What does a hypothetical worked example look like?",
+        "This example is illustrative only and does not describe any real company. Suppose a contractor reports current assets of $1,400,000 and current liabilities of $900,000, so working capital is $500,000. Suppose $50,000 of receivables are over 90 days and are excluded, giving adjusted working capital of $450,000 and adjusted net worth of $750,000 (from $800,000 reported: total assets $1,900,000 less total liabilities $1,100,000, less the same $50,000). At 10 to 20 times, working capital gives $4.5 million to $9.0 million and adjusted net worth gives $7.5 million to $15.0 million. The lesser figure, $4.5 million to $9.0 million, is a possible aggregate. If $3.0 million of work is in progress, the planning headroom is about $1.5 million to $6.0 million."
+      ],
+      [
+        "How can I increase my bonding capacity?",
+        "Most steps raise adjusted working capital or net worth, or make your numbers more reliable. UHY says collecting $100,000 of receivables outstanding over 90 days can increase bonding capacity by approximately $1 million, which matches a 10 times multiple. It also suggests evaluating how much in owner distributions is actually needed to cover owners' tax obligations, since retained profit builds the balance sheet, and notes that owner capital contributions of $100,000 would add about $1 million at the same multiple. Beyond the balance sheet, JMCO emphasizes keeping an accurate work-in-progress schedule and managing your financial position with bonding in mind throughout the year. Your surety agent or CPA can tell you which steps fit your situation."
+      ],
+      [
+        "What can a bond capacity estimate tell me, and what can it not?",
+        "An estimate can give you a directional range for planning. It can show whether a job size looks realistic, which levers matter most, and what questions to bring to your surety agent, broker or CPA. It cannot tell you what a surety will actually approve. Underwriters weigh financials, performance history, reputation and the quality of your reporting in ways a simple multiple cannot capture. BondSBA is a planning tool. It does not issue bonds, guarantee approval, or replace a surety, lender or CPA. For SBA-backed bonds, SBA guarantees certain bonds issued by sureties, but the surety still applies its own credit, capacity and character requirements."
+      ]
     ],
-    faq: [
-      ['Is a bond capacity calculator a final underwriting decision?', 'No. It is a directional planning tool. Surety markets still determine final support after full submission review.'],
-      ['What mistakes reduce usable bond capacity?', 'Weak WIP support, incomplete financials, concentrated backlog exposure, and unclear bank support can all reduce confidence quickly.'],
-      ['Who uses this guide most?', 'Brokers, producers, and construction-focused CPAs preparing contractor files before surety market outreach.'],
+    "faq": [
+      [
+        "Is there one formula that every surety uses?",
+        "No. JMCO states there is no universal formula, and sureties do not publish theirs. Multiples of working capital and net worth are rules of thumb, and results vary by surety and by the quality of your financial reporting."
+      ],
+      [
+        "What is the difference between my single limit and my aggregate limit?",
+        "The single limit is the largest individual contract the surety will bond for you. The aggregate limit is the combined value of all your active bonded projects at one time."
+      ],
+      [
+        "Do I need audited financial statements to get bonded?",
+        "It depends on the surety and program size. NASBP's authors say underwriters and producers generally request CPA-audited statements for the preceding three years, while JMCO says the threshold for independent financial reporting varies by surety and program size. Ask your agent what your surety requires."
+      ],
+      [
+        "Why would a surety count my working capital as lower than my balance sheet shows?",
+        "Sureties often adjust reported figures. UHY says receivables over 90 days may be discounted, inventory and certain prepaid expenses are generally discounted, and shareholder notes receivable and owner receivables classified as current are discounted."
+      ],
+      [
+        "Does the SBA Surety Bond Guarantee program remove the surety's review?",
+        "No. SBA guarantees bid, performance and payment bonds issued by certain sureties for eligible small businesses, with contract caps of up to $9 million for non-federal contracts and up to $14 million for federal prime contracts per SBA's page. The business must still meet the surety company's credit, capacity and character requirements."
+      ]
     ],
-  },
-  {
+    "sources": [
+      [
+        "NASBP Surety Bond Quarterly: Surety Prequalification Goes Beyond Three Cs",
+        "https://nasbp.org/wp-content/uploads/2024/11/Surety_Prequalification_Goes_Beyond_Three_Cs_-_SBQ_Winter_2021.pdf"
+      ],
+      [
+        "SBA: Surety Bonds",
+        "https://www.sba.gov/funding-programs/surety-bonds"
+      ],
+      [
+        "UHY: A Contractor's Guide to Increasing Bonding Capacity",
+        "https://uhy-us.com/insights/news/2026/august/a-contractor-s-guide-to-increasing-bonding-capacity"
+      ],
+      [
+        "JMCO: Bonding Capacity for Construction Companies",
+        "https://www.jmco.com/articles/construction/bonding-capacity-for-construction-companies/"
+      ]
+    ]
+  },  {
     slug: 'wip-schedule-errors',
     reviewed: 'September 10, 2026',
     title: 'WIP Schedule Checks: Costs, Billings and Estimates | BondSBA',
@@ -84,27 +153,96 @@ const pages = [...cashGuides,
     sources: [['NASBP: WIP as a strategic tool', 'https://www.nasbp.org/post/wip-work-in-progress-is-it-a-history-lesson-or-a-strategic-tool/'], ['BondSBA calculation methods', '/#methodology']],
   },
   {
-    slug: 'surety-submission-checklist',
-    title: 'Contractor Surety Submission Checklist | BondSBA',
-    description: 'Use a practical surety submission checklist to collect underwriter-relevant support before market outreach.',
-    heading: 'Contractor Surety Submission Checklist',
-    eyebrow: 'Submission quality control',
-    intro: 'A clean surety packet reduces follow-up loops. This checklist helps brokers, producers, and CPAs collect the support underwriters expect first.',
-    primaryCta: { href: '/sba-document-checklist', label: 'Open Checklist Tool' },
-    secondaryCta: { href: '/surety-dashboard', label: 'Open Surety Workflow' },
-    sections: [
-      ['Core packet components', 'Current financials, WIP schedule, bank support context, organizational details, bond request details, and backlog clarity form the baseline package.'],
-      ['What underwriters want less of', 'Incomplete ownership support, stale statements, unsupported growth narratives, and missing job-level context create avoidable delays.'],
-      ['How to improve first-pass quality', 'Sequence intake by risk and attach concise narrative support for unusual trends so reviewers do not need to infer key facts.'],
-      ['Best next step', 'Use the checklist and readiness workflow together so missing items and follow-up questions are explicit before packet delivery.'],
+    "slug": "surety-submission-checklist",
+    "reviewed": "December 20, 2026",
+    "title": "What Does a Surety Need to Issue a Bond? | BondSBA",
+    "description": "A plain-language checklist of what a surety typically asks a contractor for: financial statements, WIP, bank letters, indemnity, resume and credit information.",
+    "heading": "What does a surety need from a contractor to issue a bond?",
+    "eyebrow": "Surety submission checklist",
+    "intro": "A surety usually asks for company financial statements, a current work-in-progress (WIP) schedule, a bank reference and line of credit details, personal financial statements from the owners and a signed indemnity agreement, plus a resume showing you have done similar work. For a specific bond it also wants the contract or bid details. Requirements vary by surety, program and bond size, so treat this as a working checklist and confirm the final list with your broker or surety.",
+    "primaryCta": {
+      "href": "/contractor-bond-submission-scorecard",
+      "label": "Score your bond submission"
+    },
+    "secondaryCta": {
+      "href": "/wip-schedule-errors",
+      "label": "Check your WIP schedule"
+    },
+    "sections": [
+      [
+        "Is the checklist different for a first-time contractor and an established one?",
+        "Often, mainly in how much evidence the surety has to rely on. An established contractor is usually expected to bring a fuller file: several years of year-end statements, a current WIP schedule, a list of completed jobs, and an explanation of any ownership or structural changes. A newer contractor has less history, so the surety may put more weight on the owners' personal finances and credit and on the experience of the key people. In both cases a complete, organized first submission helps, because that package is how the underwriter forms an opinion of you. What a given surety asks for is its own decision."
+      ],
+      [
+        "Which financial statement level do I need: compiled, reviewed or audited?",
+        "The levels differ in how much the CPA checks. In a compilation the CPA formats your numbers into statements without verifying them. In a review the CPA performs analytical procedures and inquiries and gives limited assurance. An audit is the highest level, with transaction testing, third-party confirmations and a formal opinion. One broker guide says smaller bond programs may accept internally prepared or CPA-compiled statements, while larger programs usually need reviewed or audited ones. A CPA firm article says many sureties treat review-quality statements as the standard minimum once bonding becomes part of the business. Public owners can set their own rules, and the surety makes the final call, so ask which level your target bond size requires."
+      ],
+      [
+        "What should my WIP schedule include?",
+        "A WIP schedule lists your open jobs, typically with contract amount, costs to date, billings to date, estimated cost to complete and percent complete. From those columns an underwriter can see whether jobs are overbilled or underbilled and whether margins are holding. It is usually expected to be current and prepared on the same basis as your year-end statements, since the two are likely to be compared. If they do not agree, expect questions and possible delay. One broker guide suggests updating it at least quarterly, and monthly if you are bidding larger work, but individual sureties set their own expectations."
+      ],
+      [
+        "What do the bank reference and line of credit letter need to show?",
+        "Sureties commonly ask for a bank reference, because the bank relationship shows how you handle cash. One broker guide describes it as covering your account history, average balances and credit line details. If you have a revolving line of credit, that guide says to include the limit, the current balance and the terms. Some carrier checklists also ask about how the line is secured, when it expires and the standing of the account, though this varies by surety. Ask your broker how the letter should be addressed and what it should cover, and allow your bank some lead time."
+      ],
+      [
+        "Why do sureties ask for personal financial statements and indemnity?",
+        "A surety is extending credit and expects to be reimbursed if it has to pay a claim. It addresses that through an indemnity agreement. Most contract bonds include a personal indemnity agreement signed by the owners, so their personal assets can stand behind the surety's exposure. For that reason sureties commonly ask for a personal financial statement from each owner holding 10 percent or more of the company. The statement lists assets, liabilities and liquidity, and the surety typically pulls credit reports on the business and on each individual signing the indemnity. Whether a spouse must also provide information depends on the surety and the circumstances, so confirm this with your broker. An indemnity agreement is a legal commitment, and many contractors have their own attorney review it."
+      ],
+      [
+        "What do resumes, tax returns and interim statements add?",
+        "The company resume tells the underwriter whether you have done this kind of work. It usually covers company history, specialties, a list of completed projects (bonded and non-bonded) and resumes for the project managers, superintendents and estimators. Some sureties also ask for business or personal tax returns, and some ask for interim statements covering the period since your last year end; both vary by surety. One broker guide advises submitting year-end financials within 90 to 120 days of fiscal year end. That is one guide's suggestion rather than a universal rule, so ask your surety what timing it expects."
+      ],
+      [
+        "What does the surety need for the specific bond, and why do submissions stall?",
+        "For a specific bond the surety generally wants the bid or contract documents and project specifications, the timeline, your cost estimate and any special conditions, such as liquidated damages. Commonly cited reasons a submission slows down include missing documents, outdated financials, a WIP schedule that does not match the statements, unexplained ownership changes, unaddressed credit issues, and starting to assemble the file only when a bid deadline is close. Many contractors prepare the core file ahead of time and keep it updated, then add the bond-specific items as soon as they have them. Your broker can tell you what a particular surety needs and by when."
+      ]
     ],
-    faq: [
-      ['Does every surety market ask for identical documents?', 'No. Core expectations overlap, but each market may request additional support based on account profile and exposure.'],
-      ['Who should own checklist completion?', 'Usually a broker or producer with CPA support for financial clarity and tie-out quality.'],
-      ['How often should the checklist be refreshed?', 'At each major submission cycle and whenever account conditions change materially.'],
+    "faq": [
+      [
+        "Will submitting everything on this list guarantee a bond?",
+        "No. A surety decides case by case based on credit, capacity and character, and a complete file only lets the underwriter evaluate you. BondSBA does not issue bonds or guarantee approval."
+      ],
+      [
+        "Can I get a bond with only internally prepared financial statements?",
+        "Sometimes, for smaller bond programs, but larger programs usually need CPA-reviewed or audited statements. Ask your broker or surety what your target size requires."
+      ],
+      [
+        "Does the SBA Surety Bond Guarantee program change the checklist?",
+        "The SBA guarantees bid, performance and payment bonds issued by participating sureties for eligible small businesses, on contracts up to $9 million (non-federal) or $14 million (federal prime), according to SBA. The surety still reviews credit, capacity and character, so expect a similar file. Check SBA's page for current limits and fees."
+      ],
+      [
+        "How current does my WIP need to be?",
+        "Use the most recent period you can, prepared consistently with your financials. One broker guide suggests at least quarterly updates, and monthly when bidding large work. Your surety sets its own expectations."
+      ],
+      [
+        "Who should gather these documents?",
+        "Usually the contractor, working with a surety broker and a CPA. The broker typically packages the file for the surety, and the CPA prepares the statements."
+      ],
+      [
+        "Do I need a CPA who knows construction?",
+        "It may help. Construction accounting for percentage-of-completion and WIP differs from general accounting, and some sureties prefer statements prepared by CPAs familiar with the industry. Ask your broker what your target surety expects."
+      ]
     ],
-  },
-  {
+    "sources": [
+      [
+        "SBA: Surety bonds",
+        "https://www.sba.gov/funding-programs/surety-bonds"
+      ],
+      [
+        "Grit Insurance: Building an underwriting file",
+        "https://gritinsurance.com/bonds-surety/bond-education-center/contractor-guide-to-surety-bonding/building-an-underwriting-file/"
+      ],
+      [
+        "JMCO: Audit, review or compilation for construction companies",
+        "https://www.jmco.com/articles/construction/audit-review-or-compilation-what-your-construction-company-needs/"
+      ],
+      [
+        "Old Republic Surety (Insurance Journal): Your underwriter says you need a CPA-prepared statement",
+        "https://www.insurancejournal.com/perspectives/old-republic-surety/your-underwriter-says-you-need-a-cpa-prepared-statement-what-now-part-i.htm"
+      ]
+    ]
+  },  {
     slug: 'sba-7a-construction-guide',
     title: 'SBA 7(a) for Construction Companies | BondSBA',
     description: 'A practical SBA 7(a) construction guide focused on documentation, cash-flow support, and underwriting readiness.',
